@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alice Island | Dynamic Island untuk Windows</title>
+<meta name="description" content="Alice Island v1.0.0 | dynamic island untuk Windows: musik, timer, cuaca, to-do, file, chat AI dengan 62 tool, dan code dalam satu notch yang tak pernah menghalangi kerjaanmu.">
+<meta name="theme-color" content="#07070b">
+<meta property="og:title" content="Alice Island | Dynamic Island untuk Windows">
+<meta property="og:description" content="Satu notch untuk musik, fokus, chat AI, dan code. Gratis, data tetap lokal.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/alice-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m0 0-6-6m6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 13 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="5" width="3.6" height="14" rx="1.2" fill="currentColor"/><rect x="13.4" y="5" width="3.6" height="14" rx="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M6 5.5v13l10-6.5z" fill="currentColor"/><rect x="17" y="5" width="2.6" height="14" rx="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.2 5 6v6.2c0 4.2 2.9 7.3 7 8.6 4.1-1.3 7-4.4 7-8.6V6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top" aria-label="Alice Island">
+      <img class="brand__mark" src="assets/alice-mark.png" alt="" width="28" height="28">
+      <span class="brand__name">Alice</span>
+      <span class="brand__ver">v1.0.0</span>
+    </a>
+    <nav class="nav__links" aria-label="Navigasi utama">
+      <a href="#fitur">Fitur</a>
+      <a href="#coding">Code</a>
+      <a href="#ai">AI</a>
+      <a href="#pasang">Cara pasang</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav__actions">
+      <div class="lang-toggle" role="group" aria-label="Pilih bahasa">
+        <button type="button" class="lang-toggle__btn is-active" data-lang="id">ID</button>
+        <button type="button" class="lang-toggle__btn" data-lang="en">EN</button>
+      </div>
+      <a class="btn btn--sm btn--primary" href="#unduh" data-download>
+        <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
+        <span data-download-label>Unduh</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="wrap hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="dot"></span>Dynamic island untuk Windows · v1.0.0</p>
+        <h1 class="display">Alice tinggal<br>di atas layar.<br><span class="dim">Bukan di tab lain.</span></h1>
+        <p class="lede">Musik, timer fokus, cuaca, to-do, file, chat AI, sampai code. Semua di satu notch kecil yang tidak pernah menghalangi kerjaanmu.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="#unduh" data-download>
+            <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
+            <span data-download-label>Unduh untuk Windows</span>
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#fitur">
+            Lihat fitur
+            <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+        <p class="hero__meta" data-download-note>Windows 10/11 · 231 MB · Gratis · Butuh API key AI</p>
+      </div>
+
+      <div class="hero__visual">
+        <figure class="hero-media" data-hero-media>
+          <img
+            class="hero-media__video"
+            src="assets/hero-demo.gif"
+            width="1000"
+            height="562"
+            alt="Rekaman layar Alice Island: panel chat, Music, timer, To-do, dan Files di atas desktop Windows"
+            loading="eager"
+            decoding="async"
+          />
+          <div class="hero-media__empty">
+            <span class="hero-media__play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 7.5v9l7.5-4.5L9 7.5Z" fill="currentColor" />
+              </svg>
+            </span>
+            <p class="hero-media__title">Rekaman layar Alice Island</p>
+            <p class="hero-media__note">Video demo segera hadir</p>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="strip">
+    <div class="wrap strip__inner">
+      <div class="strip__item"><span class="tick">✓</span> Tanpa admin, installer per-user</div>
+      <div class="strip__item"><span class="tick">✓</span> Python dan backend sudah dibundel</div>
+      <div class="strip__item"><span class="tick">✓</span> API key terenkripsi akun sistem</div>
+      <div class="strip__item"><span class="tick">✓</span> Terbuka dalam ±0,6 detik</div>
+    </div>
+  </section>
+
+  <!-- PANELS -->
+  <section class="section" id="fitur">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow"><span class="dot"></span>Satu notch, lima panel</p>
+        <h2 class="h2">Yang kamu butuh, selalu di atas layar.</h2>
+        <p class="lede">Arahkan kursor ke notch untuk membuka panel, atau klik. Pindah tab lewat dock atau scroll wheel. Kursor keluar, panel menutup.</p>
+      </header>
+
+      <div class="grid grid--3">
+        <!-- MUSIC -->
+        <article class="card card--wide" data-reveal>
+          <figure class="panel-stage panel-stage--music">
+            <img src="assets/panel_music.png" alt="Panel Music Alice dengan artwork dan lirik tersinkron" width="474" height="264" loading="lazy">
+            <figcaption class="stage-ticker">
+              <span class="stage-ticker__dot"></span>
+              <span class="stage-ticker__lyric">“Hiding the tears in my eyes”</span>
+              <span class="stage-ticker__meta">Lirik</span>
+            </figcaption>
+          </figure>
+          <div class="card__body">
+            <h3 class="h3">Music</h3>
+            <p>Kontrol player apa pun yang sedang diputar di Windows, lengkap dengan artwork dan lirik yang mengikuti lagu.</p>
+            <ul class="ticks">
+              <li>Play, pause, lagu berikutnya, dan seek</li>
+              <li>Lirik tersinkron dari katalog lirik daring</li>
+              <li>Ticker lirik di notch saat menganggur</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TODAY -->
+        <article class="card" data-reveal>
+          <figure class="panel-stage">
+            <img src="assets/panel_today.png" alt="Panel Today: Pomodoro dan cuaca" width="474" height="264" loading="lazy">
+          </figure>
+          <div class="card__body">
+            <h3 class="h3">Today</h3>
+            <p>Pomodoro 25/5 dan cuaca kota kamu dalam satu panel. Timer tetap berjalan setelah aplikasi dibuka ulang.</p>
+            <ul class="ticks">
+              <li>Hitungan sesi dan progress</li>
+              <li>Prakiraan beberapa hari ke depan</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- CHAT -->
+        <article class="card" data-reveal>
+          <figure class="panel-stage">
+            <img src="assets/panel_chat.png" alt="Panel Chat dengan lampiran dan input suara" width="474" height="264" loading="lazy">
+          </figure>
+          <div class="card__body">
+            <h3 class="h3">Chat</h3>
+            <p>Satu chat untuk semua model. Tanya apa saja, lampirkan gambar atau file, lalu minta Alice mengerjakan sesuatu.</p>
+            <ul class="ticks">
+              <li>Lampiran gambar, file, dan folder proyek</li>
+              <li>Mode Chat read-only atau Agent</li>
+              <li>Input suara dengan model lokal</li>
+              <li>Setiap aksi file lewat kartu izin</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TODO -->
+        <article class="card" data-reveal>
+          <figure class="panel-stage">
+            <img src="assets/panel_todo.png" alt="Panel To-do Alice" width="474" height="264" loading="lazy">
+          </figure>
+          <div class="card__body">
+            <h3 class="h3">To-do</h3>
+            <p>Daftar kecil yang tersimpan lokal. Tanpa aplikasi tambahan, tanpa akun, tanpa sinkronisasi ke cloud.</p>
+            <ul class="ticks">
+              <li>Status selesai dan progress</li>
+              <li>Tetap ada setelah aplikasi dimulai ulang</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- FILES -->
+        <article class="card" data-reveal>
+          <figure class="panel-stage">
+            <img src="assets/panel_files.png" alt="Panel Files shelf Alice" width="474" height="264" loading="lazy">
+          </figure>
+          <div class="card__body">
+            <h3 class="h3">Files</h3>
+            <p>Titipkan file sebentar: seret ke notch, ambil lagi kapan saja. Isi file ikut tersimpan, bukan cuma namanya.</p>
+            <ul class="ticks">
+              <li>Drag &amp; drop file dari mana saja</li>
+              <li>Bisa dipakai lagi sebagai lampiran chat</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CODING -->
+  <section class="section section--alt" id="coding">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow"><span class="dot"></span>Code workspace</p>
+        <h2 class="h2">Dari obrolan jadi kode, tanpa pindah aplikasi.</h2>
+        <p class="lede">Buka jendela Code dari dock. Import folder atau buat proyek baru, lalu lihat setiap baris yang berubah dan tunjuk bagian preview yang mau diperbaiki.</p>
+      </header>
+
+      <figure class="shot shot--big" data-shot="coding">
+        <img class="shot__img" src="assets/code-projects.gif" alt="Jendela Code Alice: memilih proyek dari daftar, lalu file proyek terbuka otomatis" width="1200" height="650" loading="lazy">
+        <div class="mock mock--code">
+          <div class="mock__bar">
+            <span class="dotdot"></span><span class="dotdot"></span><span class="dotdot"></span>
+            <span class="mock__title">Alice Code</span>
+            <span class="mock__chip">Landing Page Kopi</span>
+          </div>
+          <div class="code3">
+            <aside class="tree">
+              <div class="tree__head">PROYEK</div>
+              <div class="tree__item is-active">▸ index.html</div>
+              <div class="tree__item">▸ style.css</div>
+              <div class="tree__item">▸ app.js</div>
+              <div class="tree__item tree__item--sub">▸ assets/</div>
+            </aside>
+            <div class="codechat">
+              <div class="codechat__head"><span class="live"></span>Alice siap · model pilihanmu</div>
+              <div class="bubble bubble--me bubble--sm">Bikin hero dan menu untuk landing page kopi.</div>
+              <div class="bubble bubble--ai bubble--sm">Aku buat <b>index.html</b> dan <b>style.css</b>. 2 file, 214 baris.</div>
+              <div class="bubble bubble--me bubble--sm">Tambah galeri 6 foto di bawah menu.</div>
+              <div class="bubble bubble--ai bubble--sm">Sudah. 3 perubahan, semua terlihat di tab Diff.</div>
+              <div class="codechat__composer"><span>Tambah section galeri…</span></div>
+            </div>
+            <div class="editor">
+              <div class="editor__tabs">
+                <span class="tab">File</span>
+                <span class="tab is-on">Diff <b class="badge">+18</b></span>
+                <span class="editor__path">index.html</span>
+              </div>
+              <div class="editor__body">
+                <div class="ln"><span class="n">41</span><span class="add">+   &lt;section class="hero"&gt;</span></div>
+                <div class="ln"><span class="n">42</span><span class="add">+     &lt;h1&gt;Kopi yang jujur.&lt;/h1&gt;</span></div>
+                <div class="ln"><span class="n">43</span><span class="add">+     &lt;p&gt;Diseduh dari biji lokal.&lt;/p&gt;</span></div>
+                <div class="ln"><span class="n">44</span><span class="del">-     &lt;p&gt;Coming soon&lt;/p&gt;</span></div>
+                <div class="ln"><span class="n">45</span><span class="add">+     &lt;button class="cta"&gt;Pesan sekarang&lt;/button&gt;</span></div>
+                <div class="ln"><span class="n">46</span><span class="ctx">   &lt;/section&gt;</span></div>
+                <div class="ln"><span class="n">47</span><span class="ctx"> </span></div>
+                <div class="ln"><span class="n">48</span><span class="ctx">   &lt;section class="menu"&gt;</span></div>
+                <div class="ln"><span class="n">49</span><span class="add">+    &lt;h2&gt;Menu hari ini&lt;/h2&gt;</span></div>
+                <div class="ln"><span class="n">50</span><span class="add">+    &lt;ul class="grid"&gt;</span></div>
+                <div class="ln"><span class="n">51</span><span class="add">+      &lt;li&gt;Espresso · Rp 22k&lt;/li&gt;</span></div>
+                <div class="ln"><span class="n">52</span><span class="add">+      &lt;li&gt;Latte · Rp 28k&lt;/li&gt;</span></div>
+                <div class="ln"><span class="n">53</span><span class="add">+      &lt;li&gt;Manual brew · Rp 35k&lt;/li&gt;</span></div>
+                <div class="ln"><span class="n">54</span><span class="add">+    &lt;/ul&gt;</span></div>
+                <div class="ln"><span class="n">55</span><span class="ctx">   &lt;/section&gt;</span></div>
+                <div class="ln"><span class="n">56</span><span class="ctx"> </span></div>
+                <div class="ln"><span class="n">57</span><span class="ctx">   &lt;footer&gt;…&lt;/footer&gt;</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </figure>
+
+      <div class="grid grid--4 gap-top">
+        <div class="mini" data-reveal>
+          <span class="mini__num">01</span>
+          <h3 class="h4">Diff per file</h3>
+          <p>Tab Diff menghitung tambah dan hapus tiap giliran, lengkap dengan jumlah baris yang berubah.</p>
+        </div>
+        <div class="mini" data-reveal>
+          <span class="mini__num">02</span>
+          <h3 class="h4">Preview di jendela</h3>
+          <p>Fullscreen, muat ulang, dan tutup dalam satu jendela. Tidak perlu membuka browser terpisah.</p>
+        </div>
+        <div class="mini" data-reveal>
+          <span class="mini__num">03</span>
+          <h3 class="h4">Tunjuk, bukan jelaskan</h3>
+          <p>Klik bagian preview yang salah. Anotasi ikut terkirim ke Alice sebagai acuan perbaikan.</p>
+        </div>
+        <div class="mini" data-reveal>
+          <span class="mini__num">04</span>
+          <h3 class="h4">Minimize tetap jalan</h3>
+          <p>Sesi mengecil jadi pill di notch. Tombol close berarti sesi code benar-benar berakhir.</p>
+        </div>
+      </div>
+
+      <div class="grid grid--2 gap-top">
+        <figure class="shot shot--mid" data-shot="preview">
+          <img class="shot__img" src="assets/code-preview.gif" alt="Preview proyek di jendela Code: satu area halaman dilingkari anotasi" width="800" height="499" loading="lazy">
+          <div class="mock mock--preview">
+            <div class="prev">
+              <div class="prev__bar"><span class="prev__chip">Preview</span><span class="prev__tools"><i></i><i class="is-on"></i><i></i></span></div>
+              <div class="prev__page">
+                <div class="prev__nav">
+                  <span class="prev__brand">KOPI ARJE</span>
+                  <span class="prev__links"><i></i><i></i><i></i></span>
+                </div>
+                <div class="prev__hero"><span>SEJAK 2019</span><b>Kopi yang jujur.</b><i>Diseduh dari biji lokal, setiap pagi.</i></div>
+                <div class="prev__menu">
+                  <span><b>Espresso</b><i>Rp 22k</i></span>
+                  <span><b>Latte</b><i>Rp 28k</i></span>
+                  <span><b>Manual</b><i>Rp 35k</i></span>
+                </div>
+              </div>
+              <div class="anno"><span class="anno__ring"></span><span class="anno__tip">Perbaiki area ini</span></div>
+            </div>
+          </div>
+        </figure>
+        <figure class="shot shot--mid shot--pill" data-shot="pill">
+          <div class="mock mock--idle">
+            <div class="mock__wall mock__wall--dim"></div>
+            <div class="ibu">
+              <span class="ibu__dot"></span>
+              <span class="ibu__text"><b>Code siap</b><i>alice-landing · 2 file</i></span>
+              <span class="ibu__spark"></span>
+            </div>
+            <div class="idle__caption">Proses tetap berjalan saat jendela ditutup</div>
+          </div>
+        </figure>
+      </div>
+
+      <div class="uses-row">
+        <span>Landing page</span>
+        <span>Portofolio</span>
+        <span>Dashboard statis</span>
+        <span>Prototipe UI</span>
+        <span>Motion graphic HTML</span>
+        <span>Perbaikan bug tampilan</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEVER IN THE WAY -->
+  <section class="section" id="perilaku">
+    <div class="wrap grid grid--2 grid--center">
+      <div>
+        <p class="eyebrow"><span class="dot"></span>Selalu di atas, tak pernah menghalangi</p>
+        <h2 class="h2">Klik tembus di luar bentuknya.</h2>
+        <p class="lede">Notch dibuat dengan clip region native. Area di luar bentuknya benar-benar transparan dan meneruskan klik ke jendela di belakang. Kamu tetap bisa bekerja seolah Alice tidak ada.</p>
+        <ul class="ticks ticks--big">
+          <li><b>Click-through.</b> Klik di sekitar notch tetap sampai ke aplikasi di belakangnya.</li>
+          <li><b>Hilang saat fullscreen.</b> Notch sembunyi saat menonton atau presentasi, lalu muncul lagi ketika pointer menyentuh area atas.</li>
+          <li><b>Dua bentuk.</b> Island mengambang atau Notch menempel di tepi atas layar. Ukuran idle dan expand diatur terpisah.</li>
+          <li><b>Buka dengan hover atau klik.</b> Pilih caranya di Settings, lalu tutup dengan klik di luar panel.</li>
+        </ul>
+      </div>
+      <figure class="shot shot--shapes">
+        <div class="mock mock--shapes">
+          <div class="swatch">
+            <div class="swatch__screen">
+              <div class="pill pill--island">
+                <span class="pill__dot"></span>
+                <span class="pill__lines"><i></i><i></i></span>
+              </div>
+            </div>
+            <span class="swatch__label">Island · mengambang</span>
+          </div>
+          <div class="swatch">
+            <div class="swatch__screen swatch__screen--edge">
+              <div class="pill pill--notch">
+                <span class="pill__dot"></span>
+                <span class="pill__lines"><i></i><i></i></span>
+              </div>
+            </div>
+            <span class="swatch__label">Notch · menempel</span>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- AI -->
+  <section class="section section--alt" id="ai">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow"><span class="dot"></span>AI yang benar-benar bekerja</p>
+        <h2 class="h2">Bukan cuma mengobrol. Alice memegang 62 tool.</h2>
+        <p class="lede">Baca dan tulis file, buat dokumen Office sungguhan, cari web, buka aplikasi, jalankan perintah, dan pakai skill yang kamu pasang sendiri. Tool dipanggil sesuai konteks, jadi tidak semua ikut di setiap prompt.</p>
+      </header>
+
+      <div class="grid grid--3">
+        <article class="card card--pad" data-reveal>
+          <div class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div>
+          <h3 class="h3">Izin dulu, baru jalan</h3>
+          <p>Alice menunjukkan tool yang mau dipakai, file yang disentuh, dan ringkasan aksinya. Kamu memutuskan sebelum apa pun berubah.</p>
+          <div class="option-chips">
+            <span class="option-chip is-key">Izinkan sekali</span>
+            <span class="option-chip">Untuk sesi ini</span>
+            <span class="option-chip">Selalu</span>
+            <span class="option-chip">Tolak</span>
+          </div>
+        </article>
+        <article class="card card--pad" data-reveal>
+          <div class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div>
+          <h3 class="h3">Dokumen Office sungguhan</h3>
+          <p>Dokumen pengolah kata, spreadsheet, dan presentasi asli. Dibuat dengan styling, diedit per bagian, dirapikan ulang tanpa menimpa file sumber.</p>
+          <div class="fchips">
+            <span class="fchip fchip--sm"><span class="fico fico--doc">W</span>.docx</span>
+            <span class="fchip fchip--sm"><span class="fico fico--xls">X</span>.xlsx</span>
+            <span class="fchip fchip--sm"><span class="fico fico--ppt">P</span>.pptx</span>
+          </div>
+        </article>
+        <article class="card card--pad" data-reveal>
+          <div class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></div>
+          <h3 class="h3">Pilih otakmu</h3>
+          <p>Satu provider AI bawaan, atau provider mana pun yang kompatibel memakai key milikmu. Model bisa diganti kapan saja.</p>
+          <div class="provider-chips">
+            <span class="provider-chip">Bawaan</span>
+            <span class="provider-chip">Kompatibel</span>
+            <span class="provider-chip">Custom</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="divider-grid">
+        <div data-reveal>
+          <h3 class="h4">Skills yang bisa dipasang</h3>
+          <code>@nama-skill</code>
+          <p>Pasang dari folder skill di komputermu. Instruksi dan file referensi skill dibaca hanya saat dipanggil.</p>
+        </div>
+        <div data-reveal>
+          <h3 class="h4">Web search bawaan</h3>
+<p>Pencarian web kalau key tersedia, dengan cadangan ensiklopedia daring. Hasil web tetap referensi, bukan kebenaran mutlak.</p>
+        </div>
+        <div data-reveal>
+          <h3 class="h4">Suara lokal</h3>
+<p>Model pengenal ucapan lokal untuk input suara dan TTS untuk balasan bersuara. Model diunduh sekali per perangkat lewat Settings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY -->
+  <section class="section" id="privasi">
+    <div class="wrap grid grid--2 grid--center">
+      <div>
+        <p class="eyebrow"><span class="dot"></span>Privasi &amp; izin</p>
+        <h2 class="h2">Datamu tidak ke mana-mana.</h2>
+        <p class="lede">Alice bekerja di folder workspace yang kamu tentukan. Tidak ada telemetri, akun, atau server milik kami.</p>
+        <ul class="ticks ticks--big">
+<li>API key disimpan terenkripsi oleh sistem dan tidak pernah dikirim balik ke UI.</li>
+          <li>Tool file dibatasi pada folder workspace yang kamu kunci.</li>
+          <li>Riwayat chat hanya di memori dan hilang saat aplikasi ditutup.</li>
+          <li>Shell tersedia, tetapi aksi yang mengubah state selalu lewat kartu izin. Perintah ireversibel diblokir.</li>
+        </ul>
+      </div>
+      <div class="panel-note" data-reveal>
+        <p class="panel-note__title">Yang perlu kamu tahu</p>
+<p>Alice butuh <b>API key milikmu sendiri</b> (banyak provider memberi kuota gratis, atau gateway berbayar dengan model lebih kuat). Tanpa key, panel Music, Today, To-do, dan Files tetap jalan. Chat saja yang tidak.</p>
+        <p>Installer belum ditandatangani. Windows bisa menampilkan SmartScreen saat pertama dibuka. Pilih <b>More info → Run anyway</b>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECS -->
+  <section class="section section--alt" id="pasang">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow"><span class="dot"></span>Pasang dalam satu menit</p>
+        <h2 class="h2">Tiga langkah, tanpa Python.</h2>
+      </header>
+
+      <div class="grid grid--3">
+        <div class="step" data-reveal>
+          <span class="step__n">1</span>
+          <h3 class="h4">Unduh installer</h3>
+<p>File <b>Alice-Island-Setup-1.0.0.exe</b>, ±231 MB. Backend dan Python sudah ikut di dalamnya.</p>
+        </div>
+        <div class="step" data-reveal>
+          <span class="step__n">2</span>
+          <h3 class="h4">Jalankan</h3>
+          <p>Instalasi per-user, tanpa admin. Kalau SmartScreen muncul: More info → Run anyway. Notch langsung tampil di atas layar.</p>
+        </div>
+        <div class="step" data-reveal>
+          <span class="step__n">3</span>
+          <h3 class="h4">Masukkan API key</h3>
+          <p>Settings → API, pilih provider dan tempel key. Chat, tool, dan code siap dipakai. Panel lain tetap jalan tanpa key.</p>
+        </div>
+      </div>
+
+      <div class="specs" data-reveal>
+        <div class="specs__row"><span>Sistem</span><b>Windows 10 / 11 (x64)</b></div>
+        <div class="specs__row"><span>Ukuran installer</span><b>±231 MB</b></div>
+        <div class="specs__row"><span>Dependensi</span><b>Tidak ada. Python dan backend dibundel</b></div>
+        <div class="specs__row"><span>Pemasangan</span><b>Per-user, tanpa hak admin</b></div>
+        <div class="specs__row"><span>Suara</span><b>STT &amp; TTS diunduh terpisah, per perangkat</b></div>
+        <div class="specs__row"><span>Koneksi</span><b>Internet untuk chat, web, dan cuaca. Panel lain offline</b></div>
+        <div class="specs__row"><span>Update</span><b>Cek update dari Settings dan menu tray</b></div>
+        <div class="specs__row"><span>Bentuk</span><b>Island atau Notch, ukuran terpisah</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap wrap--narrow">
+      <header class="section__head section__head--center">
+        <p class="eyebrow"><span class="dot"></span>FAQ</p>
+        <h2 class="h2">Pertanyaan yang sering muncul.</h2>
+      </header>
+
+      <div class="faq">
+        <details class="faq__item" open>
+          <summary>Apakah Alice gratis?</summary>
+<p>Aplikasinya gratis. Kamu hanya perlu API key milik sendiri, dan beberapa provider memberi kuota gratis harian yang cukup untuk pemakaian normal. Kalau mau model lain, provider atau gateway berbayar memakai saldo key milikmu.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Apakah butuh Python atau Node.js?</summary>
+          <p>Tidak. Backend Python sudah dibundel di dalam installer. Cukup pasang dan jalankan.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Bisa dipakai offline?</summary>
+          <p>Panel Music, Today, To-do, dan Files tetap jalan. Chat, pencarian web, code, dan cuaca butuh koneksi. Model suara STT/TTS diunduh sekali saat pertama dipakai.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Kenapa Windows menampilkan SmartScreen?</summary>
+          <p>Installer belum ditandatangani secara digital. Pilih <b>More info</b> lalu <b>Run anyway</b>. Verifikasi ukuran dan versi file sebelum menjalankan.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Apakah Alice bisa mengubah file di komputermu?</summary>
+          <p>Tool file hanya bekerja di folder workspace yang kamu kunci, dan setiap aksi yang mengubah file menunggu persetujuanmu. Shell bisa dipakai, tetapi perintah yang mengubah state juga lewat kartu izin, dan operasi ireversibel diblokir.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Apa bedanya Island dan Notch?</summary>
+          <p>Hanya bentuknya. Island mengambang dengan sudut kapsul, Notch menempel di tepi atas layar. Konten dan fiturnya sama, ukuran idle dan expand bisa diatur terpisah untuk masing-masing.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Model apa saja yang didukung?</summary>
+<p>Satu provider AI sudah terpasang sebagai bawaan. Kamu juga bisa menambah provider mana pun yang kompatibel lewat Settings → API, memakai nama, base URL, dan key sendiri. Varian uncensored bisa dipakai kalau providermu menyediakannya; tool dan kartu izin tetap sama.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Apa yang terjadi saat uninstall?</summary>
+<p>Installer menghapus aplikasinya saja. Preferensi, riwayat, dan model suara di <code>%LOCALAPPDATA%\Alice</code> tetap tersimpan, jadi hapus folder itu manual kalau ingin bersih total. File kerjamu di workspace tidak disentuh.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="cta" id="unduh">
+    <div class="cta__glow" aria-hidden="true"></div>
+    <div class="wrap cta__inner">
+      <img class="cta__mark" src="assets/alice-mark.png" alt="" width="72" height="72">
+      <h2 class="h2 h2--xl">Siap punya Alice di atas layar?</h2>
+      <p class="lede">Versi 1.0.0 untuk Windows 10 dan 11. Gratis, tanpa akun, tanpa telemetri.</p>
+      <a class="btn btn--primary btn--lg" href="#" data-download>
+        <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
+        <span data-download-label>Unduh Alice 1.0.0</span>
+      </a>
+      <p class="cta__meta" data-download-note>Windows 10/11 · 231 MB · Installer per-user</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand-col">
+      <div class="footer__brand">
+        <img src="assets/alice-mark.png" alt="" width="24" height="24">
+        <span>Alice Island</span>
+        <span class="footer__ver">v1.0.0</span>
+      </div>
+      <p class="footer__tagline">Dynamic island untuk Windows. Musik, fokus, chat AI, dan code tanpa pindah tab.</p>
+    </div>
+    <nav class="footer__col" aria-label="Produk">
+      <h4>Produk</h4>
+      <a href="#fitur">Fitur</a>
+      <a href="#coding">Code</a>
+      <a href="#ai">AI &amp; tools</a>
+      <a href="#privasi">Privasi</a>
+    </nav>
+    <nav class="footer__col" aria-label="Bantuan">
+      <h4>Bantuan</h4>
+      <a href="#pasang">Cara pasang</a>
+      <a href="#faq">FAQ</a>
+      <a href="#unduh">Unduh</a>
+    </nav>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>© <span id="year">2026</span> Paintclub Tornados. Dibuat untuk Windows.</p>
+    <p>Windows 10/11 x64 · v1.0.0</p>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
