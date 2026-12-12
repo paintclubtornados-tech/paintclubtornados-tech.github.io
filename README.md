@@ -1,24 +1,27 @@
 # Alice Island — landing page
 
 Halaman unduh statis untuk Alice Island v1.0.0. Tanpa build step: cukup buka `index.html`
-atau unggah seluruh folder ke GitHub Pages.
+di Edge/Chrome, atau unggah seluruh folder ke GitHub Pages.
 
-## Sebelum publish
+Live: https://paintclubtornados-tech.github.io/
 
-1. **Isi link installer** di `script.js`:
+## Link unduh
 
-   ```js
-   const CONFIG = {
-     version: "1.0.0",
-     size: "231 MB",
-     downloadUrl: "https://github.com/paintclubtornados-tech/alice-releases/releases/download/v1.0.0/Alice-Island-Setup-1.0.0.exe",
-   };
-   ```
+Di `script.js`, objek `CONFIG` paling atas:
 
-   Selama `downloadUrl` kosong, semua tombol otomatis berstatus "segera hadir".
+```js
+const CONFIG = {
+  version: "1.0.0",
+  size: "231 MB",
+  downloadUrl:
+    "https://github.com/paintclubtornados-tech/alice-releases/releases/latest/download/Alice-Island-Setup.exe",
+};
+```
 
-2. **Screenshot asli** ada di `assets/` (panel `panel_*.png` + desktop `02_*.png`–`10_*.png`).
-   Kalau file belum ada, mockup CSS tetap tampil — halaman tidak pernah kosong.
+URL tersebut adalah alias tanpa nomor versi, jadi tidak perlu diubah setiap kali ada
+rilis baru. Kalau `downloadUrl` dikosongkan, semua tombol unduh otomatis berstatus
+"segera hadir". Kalau ukuran file berubah, ubah `size` di sini dan teks "231 MB" di
+`index.html`.
 
 ## Struktur
 
@@ -27,8 +30,11 @@ index.html    satu halaman: hero, 5 panel, coding, bentuk, AI, privasi, pasang, 
 styles.css    token warna + seluruh mockup dan layout
 script.js     konfigurasi unduh, fallback screenshot, scroll reveal
 i18n.js       terjemahan ID → EN (semua teks halaman)
-assets/       logo + screenshot
+assets/       logo, screenshot panel, dan GIF demo
 ```
+
+Screenshot yang belum tersedia tidak merusak halaman: mockup CSS tetap tampil sebagai
+fallback.
 
 ## Preview lokal
 
