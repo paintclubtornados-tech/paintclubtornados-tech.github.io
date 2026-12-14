@@ -48,20 +48,25 @@
 
   /* ---------- layout ---------- */
   function layout() {
-    const dpr = Math.min(window.devicePixelRatio || 1, cssW < 700 ? 1.5 : 2);
     const rect = canvas.getBoundingClientRect();
     cssW = rect.width;
     cssH = rect.height;
     if (!cssW || !cssH) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, cssW < 700 ? 1.5 : 2);
     canvas.width = Math.round(cssW * dpr);
     canvas.height = Math.round(cssH * dpr);
     /* shrink with the viewport, but never below a readable dot size on phones;
        the matrix is simply cropped on the sides there */
     scale = Math.max(cssW / D.cardWidth, 1.15);
     const ox = (cssW - D.cardWidth * scale) / 2;
-    /* keep the field anchored to the top of the section: on tall (mobile)
-       heroes, centring it would push it under the capability cards */
-    const oy = (Math.min(cssH, 740) - D.cardHeight * scale) / 2 - 145;
+    /* anchor the field to the headline instead of a fixed pixel offset, so a
+       phone gets the same framing as desktop: the first row of dots starts just
+       above the title, whatever the hero height is */
+    const title = document.querySelector(".agent-hero__title");
+    const heroTop = canvas.getBoundingClientRect().top;
+    const titleTop = title ? title.getBoundingClientRect().top - heroTop : 136;
+    const TOP = Math.max(64, titleTop - 32);
+    const oy = TOP - D.originY * scale;
     for (let c = 0; c < D.cols; c++) xs[c] = ox + (D.originX + c * D.pitchX) * scale;
     for (let r = 0; r < D.rows; r++) ys[r] = oy + (D.originY + r * D.pitchY) * scale;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);

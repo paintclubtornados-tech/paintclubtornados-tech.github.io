@@ -413,24 +413,11 @@ code {
   );
 }
 
-/* narrow screens: dial the brightness down a little and start closer to the top */
+/* narrow screens: keep the same field framing as desktop (the canvas pins its top
+   row, see assets/hero-dots.js), only dial the brightness down a little */
 @media (max-width: 700px) {
   .agent-hero__dots {
     opacity: 0.45;
-    -webkit-mask-image: linear-gradient(
-      180deg,
-      transparent 0px,
-      #000 30px,
-      #000 380px,
-      transparent 540px
-    );
-    mask-image: linear-gradient(
-      180deg,
-      transparent 0px,
-      #000 30px,
-      #000 380px,
-      transparent 540px
-    );
   }
 }
 
