@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Keep the site discoverable through search engines, AI crawlers included.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://paintclubtornados-tech.github.io/sitemap.xml
