@@ -5,6 +5,9 @@ di Edge/Chrome, atau unggah seluruh folder ke GitHub Pages.
 
 Live: https://paintclubtornados-tech.github.io/
 
+Bahasa default **Inggris**; toggle ID/EN di kanan nav. Pilihan bahasa tidak disimpan,
+jadi tiap reload kembali ke Inggris.
+
 ## Link unduh
 
 Di `script.js`, objek `CONFIG` paling atas:

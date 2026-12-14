@@ -362,6 +362,184 @@ code {
   color: #ffffff;
 }
 
+/* ---------- agent hero ---------- */
+
+.agent-hero {
+  position: relative;
+  padding: 96px 0 76px;
+  isolation: isolate;
+  overflow: hidden;
+  text-align: center;
+}
+
+.agent-hero__glow {
+  position: absolute;
+  inset: -260px 0 auto 0;
+  height: 880px;
+  z-index: -1;
+  background:
+    radial-gradient(46% 44% at 50% -2%, rgba(255, 122, 69, 0.22), transparent 70%),
+    radial-gradient(34% 36% at 15% 12%, rgba(255, 159, 102, 0.12), transparent 72%),
+    radial-gradient(36% 38% at 85% 10%, rgba(108, 182, 255, 0.13), transparent 72%),
+    radial-gradient(40% 40% at 50% 6%, rgba(139, 92, 246, 0.12), transparent 74%);
+  filter: blur(38px);
+}
+
+.agent-hero__dots {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.58;
+  mix-blend-mode: screen;
+  --dot: rgba(255, 156, 100, 0.95);
+  /* px-based so the field always ends above the capability cards, whatever
+     the hero height is on mobile */
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    transparent 0px,
+    #000 130px,
+    #000 470px,
+    transparent 640px
+  );
+  mask-image: linear-gradient(
+    180deg,
+    transparent 0px,
+    #000 130px,
+    #000 470px,
+    transparent 640px
+  );
+}
+
+/* narrow screens: dial the brightness down a little and start closer to the top */
+@media (max-width: 700px) {
+  .agent-hero__dots {
+    opacity: 0.45;
+    -webkit-mask-image: linear-gradient(
+      180deg,
+      transparent 0px,
+      #000 30px,
+      #000 380px,
+      transparent 540px
+    );
+    mask-image: linear-gradient(
+      180deg,
+      transparent 0px,
+      #000 30px,
+      #000 380px,
+      transparent 540px
+    );
+  }
+}
+
+.agent-hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+}
+
+.agent-hero__title {
+  margin: 18px 0 0;
+  font-size: clamp(38px, 5.6vw, 66px);
+  font-weight: 780;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.agent-hero__title .dim {
+  color: #7f8799;
+}
+
+.agent-hero__lede {
+  margin-top: 20px;
+  max-width: 60ch;
+  font-size: clamp(15px, 1.2vw, 17px);
+}
+
+.agent-hero__actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: min(100%, 540px);
+  margin-top: 30px;
+}
+
+/* both buttons get the same width so the pair reads as one centred block */
+.agent-hero__actions .btn {
+  width: 100%;
+}
+
+.agent-hero__actions .btn--ghost {
+  background: rgba(255, 255, 255, 0.055);
+  border-color: rgba(255, 255, 255, 0.13);
+}
+
+.agent-hero__actions .btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.cap-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  margin: 46px 0 0;
+  padding: 0;
+  text-align: left;
+}
+
+.cap {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: 18px 18px 20px;
+  border-radius: 16px;
+  border: 1px solid var(--line-soft);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.045),
+    rgba(255, 255, 255, 0.012)
+  );
+}
+
+.cap__ico {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 2px;
+  border-radius: 10px;
+  color: #ffb27e;
+  background: rgba(255, 159, 102, 0.12);
+  border: 1px solid rgba(255, 159, 102, 0.22);
+}
+
+.cap__ico svg {
+  width: 18px;
+  height: 18px;
+}
+
+.cap b {
+  font-size: 13.5px;
+  letter-spacing: -0.01em;
+}
+
+.cap__text {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted-2);
+}
+
+.agent-hero__foot {
+  margin: 26px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
 /* ---------- hero ---------- */
 
 .hero {
@@ -383,6 +561,16 @@ code {
     radial-gradient(44% 42% at 50% 4%, rgba(139, 92, 246, 0.12), transparent 74%);
   filter: blur(36px);
   opacity: 0.95;
+}
+
+/* the original screen-focus hero now sits below the agent hero */
+.hero--showcase {
+  padding: 14px 0 74px;
+}
+
+.hero--showcase .hero__glow {
+  opacity: 0.55;
+  height: 760px;
 }
 
 .hero__inner {
@@ -1802,34 +1990,6 @@ code {
     linear-gradient(180deg, #0d1420, #070a11);
 }
 
-.pill {
-  position: absolute;
-  background: #000;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  display: grid;
-  place-items: center;
-  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.7);
-}
-
-.pill--island {
-  left: 50%;
-  top: 32%;
-  transform: translateX(-50%);
-  width: 58%;
-  height: 34px;
-  border-radius: 99px;
-}
-
-.pill--notch {
-  left: 50%;
-  top: 0;
-  transform: translateX(-50%);
-  width: 62%;
-  height: 38px;
-  border-radius: 0 0 16px 16px;
-  border-top: 0;
-}
-
 .swatch__label {
   font-size: 10px;
   letter-spacing: 0.12em;
@@ -2604,6 +2764,14 @@ code {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .agent-hero {
+    padding: 72px 0 58px;
+  }
+
+  .cap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .card--wide {
     grid-column: span 2;
     grid-template-columns: 1fr;
@@ -2719,8 +2887,31 @@ code {
     display: none;
   }
 
-  .lang-toggle {
-    display: none;
+  /* the language switch is the only thing in the top-right corner now, so it
+     just needs a slightly larger tap target on small screens */
+  .nav__actions {
+    flex: none;
+    gap: 8px;
+  }
+
+  .lang-toggle__btn {
+    padding: 7px 11px;
+    font-size: 11px;
+  }
+
+  .agent-hero {
+    padding: 64px 0 52px;
+  }
+
+  .agent-hero__actions {
+    grid-template-columns: 1fr;
+    width: min(100%, 360px);
+  }
+
+  .cap-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 32px;
   }
 
   .hero__actions {
@@ -3073,61 +3264,26 @@ code {
     linear-gradient(160deg, #1b2434 0%, #0e121b 55%, #080a11 100%);
 }
 
-.pill {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 9px;
-  padding: 0 13px;
-  background: #000;
-  border-radius: 99px;
-}
-
-.pill--island {
-  top: 50%;
+/* real captures of the two shapes, cut out of the app screenshots */
+.swatch__shape {
+  position: absolute;
   left: 50%;
+  height: auto;
+  filter: drop-shadow(0 16px 30px rgba(0, 0, 0, 0.66));
+  pointer-events: none;
+  user-select: none;
+}
+
+.swatch__shape--island {
+  top: 50%;
+  width: 74%;
   transform: translate(-50%, -50%);
-  width: 72%;
-  height: 44px;
 }
 
-.pill--notch {
-  width: 76%;
-  height: 46px;
-  border-radius: 0 0 18px 18px;
+.swatch__shape--notch {
   top: 0;
-  border-top: 0;
-}
-
-.pill__dot {
-  width: 18px;
-  height: 18px;
-  border-radius: 6px;
-  background: linear-gradient(150deg, #ff9a67, #ff6a3d);
-  box-shadow: 0 0 16px rgba(255, 122, 69, 0.55);
-  flex: none;
-}
-
-.pill__lines {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-
-.pill__lines i {
-  display: block;
-  height: 3px;
-  border-radius: 2px;
-  background: rgba(255, 255, 255, 0.62);
-}
-
-.pill__lines i:first-child {
-  width: 52px;
-}
-
-.pill__lines i:last-child {
-  width: 32px;
-  background: rgba(255, 255, 255, 0.28);
+  width: 80%;
+  transform: translateX(-50%);
 }
 
 .swatch__label {
@@ -3212,10 +3368,6 @@ code {
 
   .hero__visual .mock__dock {
     display: none;
-  }
-
-  .lang-toggle {
-    display: inline-flex;
   }
 }
 

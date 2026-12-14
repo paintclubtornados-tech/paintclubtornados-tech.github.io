@@ -19,6 +19,27 @@
       "Music, focus timer, weather, to-do, files, AI chat, even code. All in one tiny notch that never gets in your way.",
     "Unduh untuk Windows": "Download for Windows",
     "Lihat fitur": "See features",
+
+    /* agent hero */
+    "Dynamic island untuk Windows": "Dynamic island for Windows",
+    "Kenalan sama Alice,": "Meet Alice,",
+    "AI yang tinggal di mesinmu.": "the AI that lives in your machine",
+    "Nulis laporan, nyusun rencana, bikin dokumen, sampai cari ide. Semua dari satu notch kecil di atas layar. Tanpa buka tab, tanpa bolak-balik copy-paste.":
+      "Write reports, plan your week, build documents and find ideas. All from one small notch above your screen. No extra tab, no copying back and forth.",
+    "Laporan": "Reports",
+    "Draf laporan, ringkasan rapat, dan bagian tulisan yang perlu dirapikan.":
+      "Report drafts, meeting summaries, and the writing that needs another pass.",
+    "Perencanaan": "Planning",
+    "Pecah kerjaan jadi langkah, susun jadwal, dan jaga to-do tetap jalan.":
+      "Break work into steps, lay out the schedule, keep the to-do list moving.",
+    "Dokumen": "Documents",
+    "Dokumen pengolah kata, spreadsheet, dan presentasi asli, sudah berformat.":
+      "Text documents, spreadsheets and real slide decks, formatted from the start.",
+    "Ide": "Ideas",
+    "Brainstorm, riset singkat, dan alternatif saat kamu mentok.":
+      "Brainstorming, quick research, and alternatives when you get stuck.",
+    "Tanya seperti ke rekan kerja. Alice yang buka file, nulis, dan menyimpan hasilnya.":
+      "Ask it like a colleague. Alice opens the file, writes, and saves the result.",
     "Windows 10/11 · 231 MB · Gratis · Butuh API key AI":
       "Windows 10/11 · 231 MB · Free · Requires an AI API key",
     "Model pilihanmu": "Your chosen model",
@@ -282,7 +303,6 @@
 
   function applyLang(lang) {
     document.documentElement.lang = lang;
-    localStorage.setItem("alice_lang", lang);
 
     document.title =
       lang === "en"
@@ -314,18 +334,27 @@
 
     document.querySelectorAll(".lang-toggle__btn").forEach((btn) => {
       btn.classList.toggle("is-active", btn.dataset.lang === lang);
+      btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
     });
   }
 
-  document.addEventListener("DOMContentLoaded", () => {
+  function boot() {
     const buttons = document.querySelectorAll(".lang-toggle__btn");
     if (!buttons.length) return;
 
-    const saved = localStorage.getItem("alice_lang") || "id";
-    applyLang(saved);
+    /* always start in English: the choice is not saved, so this is also the
+       state after every reload. Nothing here touches localStorage. */
+    applyLang("en");
 
     buttons.forEach((btn) => {
-      btn.addEventListener("click", () => applyLang(btn.dataset.lang));
+      btn.addEventListener("click", (event) => {
+        event.preventDefault();
+        applyLang(btn.dataset.lang);
+      });
     });
-  });
+  }
+
+  /* the script sits at the end of <body>, so translate before the first paint
+     instead of waiting for DOMContentLoaded (no flash of Indonesian copy) */
+  boot();
 })();

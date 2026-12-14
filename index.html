@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 
@@ -27,6 +27,9 @@
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.2 5 6v6.2c0 4.2 2.9 7.3 7 8.6 4.1-1.3 7-4.4 7-8.6V6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
   <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3.5h7l4 4v13H7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 3.5v4h4M10 12h5M10 15.5h5M10 8.5h2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-plan" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="15" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 3.5v4M16 3.5v4M4 10h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m8.6 14.6 1.7 1.7 3.4-3.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.5 13.9 9l5.6 1.9-5.6 1.9L12 18.4l-1.9-5.6L4.5 10.9 10.1 9z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M18.2 16.2l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="currentColor"/></symbol>
 </svg>
 
 <header class="nav" id="nav">
@@ -38,33 +41,75 @@
     </a>
     <nav class="nav__links" aria-label="Navigasi utama">
       <a href="#fitur">Fitur</a>
-      <a href="#coding">Code</a>
       <a href="#ai">AI</a>
+      <a href="#coding">Code</a>
       <a href="#pasang">Cara pasang</a>
       <a href="#faq">FAQ</a>
     </nav>
     <div class="nav__actions">
-      <div class="lang-toggle" role="group" aria-label="Pilih bahasa">
+      <div class="lang-toggle" role="group" aria-label="Language / Bahasa">
         <button type="button" class="lang-toggle__btn is-active" data-lang="id">ID</button>
         <button type="button" class="lang-toggle__btn" data-lang="en">EN</button>
       </div>
-      <a class="btn btn--sm btn--primary" href="#unduh" data-download>
-        <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
-        <span data-download-label>Unduh</span>
-      </a>
     </div>
   </div>
 </header>
 
 <main id="top">
 
+  <!-- AGENT HERO -->
+  <section class="agent-hero">
+    <div class="agent-hero__glow" aria-hidden="true"></div>
+    <canvas class="agent-hero__dots" id="heroDots" aria-hidden="true"></canvas>
+    <div class="wrap agent-hero__inner">
+      <p class="eyebrow"><span class="dot"></span>Desktop agent · v1.0.0</p>
+      <h1 class="agent-hero__title">Kenalan sama Alice,<br><span class="dim">AI yang tinggal di mesinmu.</span></h1>      <p class="lede agent-hero__lede">Nulis laporan, nyusun rencana, bikin dokumen, sampai cari ide. Semua dari satu notch kecil di atas layar. Tanpa buka tab, tanpa bolak-balik copy-paste.</p>
+      <div class="agent-hero__actions">
+        <a class="btn btn--primary btn--lg" href="#unduh" data-download>
+          <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
+          <span data-download-label>Unduh untuk Windows</span>
+        </a>
+        <a class="btn btn--ghost btn--lg" href="#fitur">
+          Lihat fitur
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+      <p class="hero__meta" data-download-note>Windows 10/11 · 231 MB · Gratis · Butuh API key AI</p>
+
+      <ul class="cap-grid">
+        <li class="cap">
+          <span class="cap__ico"><svg aria-hidden="true"><use href="#i-doc"/></svg></span>
+          <b>Laporan</b>
+          <span class="cap__text">Draf laporan, ringkasan rapat, dan bagian tulisan yang perlu dirapikan.</span>
+        </li>
+        <li class="cap">
+          <span class="cap__ico"><svg aria-hidden="true"><use href="#i-plan"/></svg></span>
+          <b>Perencanaan</b>
+          <span class="cap__text">Pecah kerjaan jadi langkah, susun jadwal, dan jaga to-do tetap jalan.</span>
+        </li>
+        <li class="cap">
+          <span class="cap__ico"><svg aria-hidden="true"><use href="#i-layers"/></svg></span>
+          <b>Dokumen</b>
+          <span class="cap__text">Dokumen pengolah kata, spreadsheet, dan presentasi asli, sudah berformat.</span>
+        </li>
+        <li class="cap">
+          <span class="cap__ico"><svg aria-hidden="true"><use href="#i-spark"/></svg></span>
+          <b>Ide</b>
+          <span class="cap__text">Brainstorm, riset singkat, dan alternatif saat kamu mentok.</span>
+        </li>
+      </ul>
+
+      <p class="agent-hero__foot">Tanya seperti ke rekan kerja. Alice yang buka file, nulis, dan menyimpan hasilnya.</p>
+    </div>
+  </section>
+
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero hero--showcase">
     <div class="hero__glow" aria-hidden="true"></div>
     <div class="wrap hero__inner">
       <div class="hero__copy">
-        <p class="eyebrow"><span class="dot"></span>Dynamic island untuk Windows · v1.0.0</p>
-        <h1 class="display">Alice tinggal<br>di atas layar.<br><span class="dim">Bukan di tab lain.</span></h1>
+        <p class="eyebrow"><span class="dot"></span>Dynamic island untuk Windows</p>
+        <h2 class="display">Alice tinggal<br>di atas layar.<br><span class="dim">Bukan di tab lain.</span></h2>
         <p class="lede">Musik, timer fokus, cuaca, to-do, file, chat AI, sampai code. Semua di satu notch kecil yang tidak pernah menghalangi kerjaanmu.</p>
         <div class="hero__actions">
           <a class="btn btn--primary btn--lg" href="#unduh" data-download>
@@ -210,8 +255,69 @@
     </div>
   </section>
 
+  <!-- AI -->
+  <section class="section section--alt" id="ai">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow"><span class="dot"></span>AI yang benar-benar bekerja</p>
+        <h2 class="h2">Bukan cuma mengobrol. Alice memegang 62 tool.</h2>
+        <p class="lede">Baca dan tulis file, buat dokumen Office sungguhan, cari web, buka aplikasi, jalankan perintah, dan pakai skill yang kamu pasang sendiri. Tool dipanggil sesuai konteks, jadi tidak semua ikut di setiap prompt.</p>
+      </header>
+
+      <div class="grid grid--3">
+        <article class="card card--pad" data-reveal>
+          <div class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div>
+          <h3 class="h3">Izin dulu, baru jalan</h3>
+          <p>Alice menunjukkan tool yang mau dipakai, file yang disentuh, dan ringkasan aksinya. Kamu memutuskan sebelum apa pun berubah.</p>
+          <div class="option-chips">
+            <span class="option-chip is-key">Izinkan sekali</span>
+            <span class="option-chip">Untuk sesi ini</span>
+            <span class="option-chip">Selalu</span>
+            <span class="option-chip">Tolak</span>
+          </div>
+        </article>
+        <article class="card card--pad" data-reveal>
+          <div class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div>
+          <h3 class="h3">Dokumen Office sungguhan</h3>
+          <p>Dokumen pengolah kata, spreadsheet, dan presentasi asli. Dibuat dengan styling, diedit per bagian, dirapikan ulang tanpa menimpa file sumber.</p>
+          <div class="fchips">
+            <span class="fchip fchip--sm"><span class="fico fico--doc">W</span>.docx</span>
+            <span class="fchip fchip--sm"><span class="fico fico--xls">X</span>.xlsx</span>
+            <span class="fchip fchip--sm"><span class="fico fico--ppt">P</span>.pptx</span>
+          </div>
+        </article>
+        <article class="card card--pad" data-reveal>
+          <div class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></div>
+          <h3 class="h3">Pilih otakmu</h3>
+          <p>Satu provider AI bawaan, atau provider mana pun yang kompatibel memakai key milikmu. Model bisa diganti kapan saja.</p>
+          <div class="provider-chips">
+            <span class="provider-chip">Bawaan</span>
+            <span class="provider-chip">Kompatibel</span>
+            <span class="provider-chip">Custom</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="divider-grid">
+        <div data-reveal>
+          <h3 class="h4">Skills yang bisa dipasang</h3>
+          <code>@nama-skill</code>
+          <p>Pasang dari folder skill di komputermu. Instruksi dan file referensi skill dibaca hanya saat dipanggil.</p>
+        </div>
+        <div data-reveal>
+          <h3 class="h4">Web search bawaan</h3>
+<p>Pencarian web kalau key tersedia, dengan cadangan ensiklopedia daring. Hasil web tetap referensi, bukan kebenaran mutlak.</p>
+        </div>
+        <div data-reveal>
+          <h3 class="h4">Suara lokal</h3>
+<p>Model pengenal ucapan lokal untuk input suara dan TTS untuk balasan bersuara. Model diunduh sekali per perangkat lewat Settings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- CODING -->
-  <section class="section section--alt" id="coding">
+  <section class="section" id="coding">
     <div class="wrap">
       <header class="section__head">
         <p class="eyebrow"><span class="dot"></span>Code workspace</p>
@@ -343,7 +449,7 @@
   </section>
 
   <!-- NEVER IN THE WAY -->
-  <section class="section" id="perilaku">
+  <section class="section section--alt" id="perilaku">
     <div class="wrap grid grid--2 grid--center">
       <div>
         <p class="eyebrow"><span class="dot"></span>Selalu di atas, tak pernah menghalangi</p>
@@ -360,85 +466,22 @@
         <div class="mock mock--shapes">
           <div class="swatch">
             <div class="swatch__screen">
-              <div class="pill pill--island">
-                <span class="pill__dot"></span>
-                <span class="pill__lines"><i></i><i></i></span>
-              </div>
+              <img class="swatch__shape swatch__shape--island" src="assets/shape-island.png"
+                   alt="Alice Island mengambang, bentuk pil dengan timer berjalan"
+                   width="166" height="44" loading="lazy" decoding="async">
             </div>
             <span class="swatch__label">Island · mengambang</span>
           </div>
           <div class="swatch">
             <div class="swatch__screen swatch__screen--edge">
-              <div class="pill pill--notch">
-                <span class="pill__dot"></span>
-                <span class="pill__lines"><i></i><i></i></span>
-              </div>
+              <img class="swatch__shape swatch__shape--notch" src="assets/shape-notch.png"
+                   alt="Alice Notch menempel di tepi atas layar"
+                   width="178" height="42" loading="lazy" decoding="async">
             </div>
             <span class="swatch__label">Notch · menempel</span>
           </div>
         </div>
       </figure>
-    </div>
-  </section>
-
-  <!-- AI -->
-  <section class="section section--alt" id="ai">
-    <div class="wrap">
-      <header class="section__head">
-        <p class="eyebrow"><span class="dot"></span>AI yang benar-benar bekerja</p>
-        <h2 class="h2">Bukan cuma mengobrol. Alice memegang 62 tool.</h2>
-        <p class="lede">Baca dan tulis file, buat dokumen Office sungguhan, cari web, buka aplikasi, jalankan perintah, dan pakai skill yang kamu pasang sendiri. Tool dipanggil sesuai konteks, jadi tidak semua ikut di setiap prompt.</p>
-      </header>
-
-      <div class="grid grid--3">
-        <article class="card card--pad" data-reveal>
-          <div class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div>
-          <h3 class="h3">Izin dulu, baru jalan</h3>
-          <p>Alice menunjukkan tool yang mau dipakai, file yang disentuh, dan ringkasan aksinya. Kamu memutuskan sebelum apa pun berubah.</p>
-          <div class="option-chips">
-            <span class="option-chip is-key">Izinkan sekali</span>
-            <span class="option-chip">Untuk sesi ini</span>
-            <span class="option-chip">Selalu</span>
-            <span class="option-chip">Tolak</span>
-          </div>
-        </article>
-        <article class="card card--pad" data-reveal>
-          <div class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div>
-          <h3 class="h3">Dokumen Office sungguhan</h3>
-          <p>Dokumen pengolah kata, spreadsheet, dan presentasi asli. Dibuat dengan styling, diedit per bagian, dirapikan ulang tanpa menimpa file sumber.</p>
-          <div class="fchips">
-            <span class="fchip fchip--sm"><span class="fico fico--doc">W</span>.docx</span>
-            <span class="fchip fchip--sm"><span class="fico fico--xls">X</span>.xlsx</span>
-            <span class="fchip fchip--sm"><span class="fico fico--ppt">P</span>.pptx</span>
-          </div>
-        </article>
-        <article class="card card--pad" data-reveal>
-          <div class="ico-badge"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></div>
-          <h3 class="h3">Pilih otakmu</h3>
-          <p>Satu provider AI bawaan, atau provider mana pun yang kompatibel memakai key milikmu. Model bisa diganti kapan saja.</p>
-          <div class="provider-chips">
-            <span class="provider-chip">Bawaan</span>
-            <span class="provider-chip">Kompatibel</span>
-            <span class="provider-chip">Custom</span>
-          </div>
-        </article>
-      </div>
-
-      <div class="divider-grid">
-        <div data-reveal>
-          <h3 class="h4">Skills yang bisa dipasang</h3>
-          <code>@nama-skill</code>
-          <p>Pasang dari folder skill di komputermu. Instruksi dan file referensi skill dibaca hanya saat dipanggil.</p>
-        </div>
-        <div data-reveal>
-          <h3 class="h4">Web search bawaan</h3>
-<p>Pencarian web kalau key tersedia, dengan cadangan ensiklopedia daring. Hasil web tetap referensi, bukan kebenaran mutlak.</p>
-        </div>
-        <div data-reveal>
-          <h3 class="h4">Suara lokal</h3>
-<p>Model pengenal ucapan lokal untuk input suara dan TTS untuk balasan bersuara. Model diunduh sekali per perangkat lewat Settings.</p>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -578,8 +621,8 @@
     <nav class="footer__col" aria-label="Produk">
       <h4>Produk</h4>
       <a href="#fitur">Fitur</a>
-      <a href="#coding">Code</a>
       <a href="#ai">AI &amp; tools</a>
+      <a href="#coding">Code</a>
       <a href="#privasi">Privasi</a>
     </nav>
     <nav class="footer__col" aria-label="Bantuan">
@@ -595,7 +638,9 @@
   </div>
 </footer>
 
-<script src="i18n.js"></script>
-<script src="script.js"></script>
+<script src="assets/dot-matrix-data.js?v=2"></script>
+<script src="assets/hero-dots.js?v=2"></script>
+<script src="i18n.js?v=2"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
