@@ -553,6 +553,7 @@ code {
 /* the original screen-focus hero now sits below the agent hero */
 .hero--showcase {
   padding: 14px 0 74px;
+  scroll-margin-top: 84px;
 }
 
 .hero--showcase .hero__glow {
@@ -578,14 +579,6 @@ code {
   margin-inline: auto;
   max-width: 56ch;
   font-size: clamp(15px, 1.25vw, 17px);
-}
-
-.hero__actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 34px;
 }
 
 .hero__meta {
@@ -2721,10 +2714,6 @@ code {
 
   .hero .lede {
     margin-inline: auto;
-  }
-
-  .hero__actions {
-    justify-content: center;
   }
 
   .hero__visual {
