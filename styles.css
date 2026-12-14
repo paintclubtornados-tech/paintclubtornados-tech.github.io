@@ -113,18 +113,6 @@ code {
 
 /* ---------- type ---------- */
 
-.display {
-  font-size: clamp(42px, 5vw, 70px);
-  line-height: 1.04;
-  letter-spacing: -0.045em;
-  font-weight: 700;
-  margin: 20px 0 0;
-}
-
-.display .dim {
-  color: #7f8799;
-}
-
 .h2 {
   font-size: clamp(30px, 3.5vw, 46px);
   line-height: 1.1;
@@ -559,6 +547,12 @@ code {
 .hero--showcase .hero__glow {
   opacity: 0.55;
   height: 760px;
+}
+
+/* same type scale as the section headings, single colour, two balanced lines */
+.hero--showcase .h2 {
+  max-width: 21ch;
+  margin-inline: auto;
 }
 
 .hero__inner {
@@ -2804,10 +2798,6 @@ code {
 
   .card--wide {
     grid-column: span 1;
-  }
-
-  .display {
-    font-size: clamp(36px, 10.5vw, 54px);
   }
 
   .h2 {

@@ -12,9 +12,7 @@
 
     /* hero */
     "Dynamic island untuk Windows · v1.0.0": "Dynamic island for Windows · v1.0.0",
-    "Alice tinggal": "Alice lives",
-    "di atas layar.": "above your screen.",
-    "Bukan di tab lain.": "Not in another tab.",
+    "Alice tinggal di atas layar. Bukan di tab lain.": "Alice lives above your screen. Not in another tab.",
     "Musik, timer fokus, cuaca, to-do, file, chat AI, sampai code. Semua di satu notch kecil yang tidak pernah menghalangi kerjaanmu.":
       "Music, focus timer, weather, to-do, files, AI chat, even code. All in one tiny notch that never gets in your way.",
     "Unduh untuk Windows": "Download for Windows",
