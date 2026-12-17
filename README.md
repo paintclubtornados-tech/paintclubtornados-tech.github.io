@@ -1,6 +1,6 @@
 # Alice Island — landing page
 
-Halaman unduh statis untuk Alice Island v1.0.0. Tanpa build step: cukup buka `index.html`
+Halaman unduh statis untuk Alice Island. Tanpa build step: cukup buka `index.html`
 di Edge/Chrome, atau unggah seluruh folder ke GitHub Pages.
 
 Live: https://paintclubtornados-tech.github.io/
@@ -14,8 +14,6 @@ Di `script.js`, objek `CONFIG` paling atas:
 
 ```js
 const CONFIG = {
-  version: "1.0.0",
-  size: "231 MB",
   downloadUrl:
     "https://github.com/paintclubtornados-tech/alice-releases/releases/latest/download/Alice-Island-Setup.exe",
 };
@@ -23,8 +21,8 @@ const CONFIG = {
 
 URL tersebut adalah alias tanpa nomor versi, jadi tidak perlu diubah setiap kali ada
 rilis baru. Kalau `downloadUrl` dikosongkan, semua tombol unduh otomatis berstatus
-"segera hadir". Kalau ukuran file berubah, ubah `size` di sini dan teks "231 MB" di
-`index.html`.
+"segera hadir". Halaman sengaja tidak mencantumkan nomor versi atau ukuran file,
+jadi tetap berlaku untuk rilis berikutnya.
 
 ## Struktur
 

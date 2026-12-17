@@ -11,7 +11,6 @@
     "Unduh, segera hadir": "Download, coming soon",
 
     /* hero */
-    "Dynamic island untuk Windows · v1.0.0": "Dynamic island for Windows · v1.0.0",
     "Alice tinggal di atas layar. Bukan di tab lain.": "Alice lives above your screen. Not in another tab.",
     "Musik, timer fokus, cuaca, to-do, file, chat AI, sampai code. Semua di satu notch kecil yang tidak pernah menghalangi kerjaanmu.":
       "Music, focus timer, weather, to-do, files, AI chat, even code. All in one tiny notch that never gets in your way.",
@@ -38,8 +37,8 @@
       "Brainstorming, quick research, and alternatives when you get stuck.",
     "Tanya seperti ke rekan kerja. Alice yang buka file, nulis, dan menyimpan hasilnya.":
       "Ask it like a colleague. Alice opens the file, writes, and saves the result.",
-    "Windows 10/11 · 231 MB · Gratis · Butuh API key AI":
-      "Windows 10/11 · 231 MB · Free · Requires an AI API key",
+    "Windows 10/11 · Gratis · Butuh API key AI":
+      "Windows 10/11 · Free · Requires an AI API key",
     "Model pilihanmu": "Your chosen model",
     "Ringkas file rapat kemarin, lalu bikin to-do-nya.":
       "Summarize yesterday's meeting file, then build the to-do list.",
@@ -217,9 +216,9 @@
     "Landing Page Kopi": "Coffee Landing Page",
     "Kopi yang jujur.": "Honest coffee.",
     "SEJAK 2019": "SINCE 2019",
-"Alice-Island-Setup-1.0.0.exe": "Alice-Island-Setup-1.0.0.exe",
-    ", ±231 MB. Backend dan Python sudah ikut di dalamnya.":
-      ", ±231 MB. The backend and Python are already inside.",
+"Alice-Island-Setup.exe": "Alice-Island-Setup.exe",
+    ". Backend dan Python sudah ikut di dalamnya.":
+      ". The backend and Python are already inside.",
     "Jalankan": "Run it",
     "Instalasi per-user, tanpa admin. Kalau SmartScreen muncul: More info → Run anyway. Notch langsung tampil di atas layar.":
       "Per-user install, no admin. If SmartScreen appears: More info → Run anyway. The notch shows up right away.",
@@ -230,8 +229,6 @@
     /* specs */
     "Sistem": "System",
     "Windows 10 / 11 (x64)": "Windows 10 / 11 (x64)",
-    "Ukuran installer": "Installer size",
-    "±231 MB": "±231 MB",
     "Dependensi": "Dependencies",
     "Tidak ada. Python dan backend dibundel": "None. Python and the backend are bundled",
     "Pemasangan": "Install",
@@ -281,10 +278,10 @@
 
     /* CTA + footer */
     "Siap punya Alice di atas layar?": "Ready to put Alice above your screen?",
-    "Versi 1.0.0 untuk Windows 10 dan 11. Gratis, tanpa akun, tanpa telemetri.":
-      "Version 1.0.0 for Windows 10 and 11. Free, no account, no telemetry.",
-    "Unduh Alice 1.0.0": "Download Alice 1.0.0",
-    "Windows 10/11 · 231 MB · Installer per-user": "Windows 10/11 · 231 MB · Per-user installer",
+    "Untuk Windows 10 dan 11. Gratis, tanpa akun, tanpa telemetri.":
+      "For Windows 10 and 11. Free, no account, no telemetry.",
+    "Unduh Alice": "Download Alice",
+    "Windows 10/11 · Installer per-user": "Windows 10/11 · Per-user installer",
     "Alice Island": "Alice Island",
     "Dynamic island untuk Windows. Musik, fokus, chat AI, dan code tanpa pindah tab.":
       "Dynamic island for Windows. Music, focus, AI chat, and code without switching tabs.",
@@ -293,7 +290,7 @@
     "Privasi": "Privacy",
     "Bantuan": "Help",
     "Paintclub Tornados. Dibuat untuk Windows.": "Paintclub Tornados. Built for Windows.",
-    "Windows 10/11 x64 · v1.0.0": "Windows 10/11 x64 · v1.0.0"
+    "Windows 10/11 x64": "Windows 10/11 x64"
   };
 
   const originals = new WeakMap();

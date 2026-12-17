@@ -4,8 +4,6 @@
    Selama kosong, semua tombol unduh otomatis berstatus "segera hadir".
    */
 const CONFIG = {
-  version: "1.0.0",
-  size: "231 MB",
   downloadUrl:
     "https://github.com/paintclubtornados-tech/alice-releases/releases/latest/download/Alice-Island-Setup.exe",
 };
